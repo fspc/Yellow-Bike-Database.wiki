@@ -13,6 +13,5 @@ If you don’t want to install Git, but you are feeling adventurous and want to 
 To clone YBDB, change to a directory in which you want to store YBDB (e.g. ~/Sites):
 
 `git clone https://github.com/Yellow-Bike-Database/tracks.git`
-
 `cd tracks`
 
