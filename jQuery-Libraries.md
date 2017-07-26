@@ -1,0 +1,1 @@
+Chosen is used for nice select boxes: [https://harvesthq.github.io/chosen/](https://harvesthq.github.io/chosen/)
