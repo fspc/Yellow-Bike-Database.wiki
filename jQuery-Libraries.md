@@ -7,3 +7,5 @@ wNumb is used for the formatting / display of numbers that is used with the slid
 PickMeUp is the nice date picker used in stats: [https://github.com/nazar-pc/PickMeUp](https://github.com/nazar-pc/PickMeUp)
 
 Mask makes masks on form fields and html elements which really helps in causing people to enter data correctly and intuitively: [https://igorescobar.github.io/jQuery-Mask-Plugin/](https://igorescobar.github.io/jQuery-Mask-Plugin/)
+
+jEditable provides inplace editing, used for change on the transactions page: [https://appelsiini.net/projects/jeditable/](https://appelsiini.net/projects/jeditable/)
