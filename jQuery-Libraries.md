@@ -2,4 +2,8 @@ Chosen is used for nice select boxes: [https://harvesthq.github.io/chosen/](http
 
 noUiSlider is used for the slider to choose accounting ranges: [https://refreshless.com/nouislider/](https://refreshless.com/nouislider/)
 
-wNumb is used for the formatting / display of numbers: [https://refreshless.com/wnumb/](https://refreshless.com/wnumb/)
+wNumb is used for the formatting / display of numbers that is used with the slider: [https://refreshless.com/wnumb/](https://refreshless.com/wnumb/)
+
+PickMeUp is the nice date picker used in stats: [https://github.com/nazar-pc/PickMeUp](https://github.com/nazar-pc/PickMeUp)
+
+Mask makes masks on form fields and html elements which really helps in causing people to enter data correctly and intuitively: [https://igorescobar.github.io/jQuery-Mask-Plugin/](https://igorescobar.github.io/jQuery-Mask-Plugin/)
