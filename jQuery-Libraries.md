@@ -1,4 +1,4 @@
-* Chosen is used for nice select boxes: [https://harvesthq.github.io/chosen/](https://harvesthq.github.io/chosen/)
+* Chosen is used for nice select boxes used primarily for contacts: [https://harvesthq.github.io/chosen/](https://harvesthq.github.io/chosen/)
 
 * noUiSlider is used for the slider to choose accounting ranges: [https://refreshless.com/nouislider/](https://refreshless.com/nouislider/)
 
