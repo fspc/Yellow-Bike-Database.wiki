@@ -8,4 +8,4 @@ The short - read/study:
 * [Waiver Text](https://github.com/fspc/Yellow-Bike-Database/blob/devel/Connections/waiver.txt) (change as required)
 * [Docker Howto](https://github.com/fspc/Yellow-Bike-Database/blob/devel/examples/docker.txt) (could use some updates)
 * [Setting up YBDB securely in the shop](https://github.com/fspc/Yellow-Bike-Database/blob/devel/examples/secure-terminals.txt) (Could use some updates)
-* [Mailman connector example](https://github.com/fspc/Yellow-Bike-Database/blob/devel/examples/mailman_connector_example.js) (Mailman is one example, but other services can be connected)
+* [Mailman connector example (Node.js)](https://github.com/fspc/Yellow-Bike-Database/blob/devel/examples/mailman_connector_example.js) (Mailman is one example, but other services can be connected)
