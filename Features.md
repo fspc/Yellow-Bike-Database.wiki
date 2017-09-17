@@ -1,1 +1,1 @@
-TODO (I will say there are a lot of really, really, useful features for almost every bike project in existence.)
+TODO (There are many really, really, useful features for almost every bike project in existence.)
