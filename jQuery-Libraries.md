@@ -14,4 +14,4 @@
 
 * jQuery UI provides a spinner for volunteer hours redeeming capabilities in transactions.   Watered down version that includes only requirments for the spinner widget: widget.js, form-reset-mixin.js, jquery-1-7.js, keycode.js, labels.js, widgets/button.js, widgets/checkboxradio.js, widgets/controlgroup.js, widgets/mouse.js, widgets/spinner.js: [https://jqueryui.com/spinner/#decimal](https://jqueryui.com/spinner/#decimal)
 
-* Tabulator provides easy to use, fully featured, interactive table capabilities that will be used in reports.  Requires jQuery UI: [http://tabulator.info/](http://tabulator.info/)
+* Tabulator (3.3) provides easy to use, fully featured, interactive table capabilities that will be used in reports.  Requires jQuery UI: [http://tabulator.info/](http://tabulator.info/)
