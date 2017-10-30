@@ -1,3 +1,3 @@
 TODO (There are many really, really, useful features for almost every bike project in existence.)  
 Light Bulb ideas to discuss features:
-* Put photos of feature and/or link to a video
+* Put photos of features and/or link to a video
