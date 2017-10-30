@@ -16,4 +16,4 @@
 
 * Tabulator (3.3) provides easy to use, fully featured, interactive table capabilities that is now being used in some reports to expose YBDB's constituent relationship manager (CRM).  Requires jQuery UI: [http://tabulator.info/](http://tabulator.info/)
 
-* Moment.js (2.19.1) is required to use the date and time sorter in Tabulator: [http://momentjs.com/](http://momentjs.com/)
+* Moment.js (2.19.1) which parses, validates, manipulates, and display dates and times is required for accurate date and time sorting in Tabulator: [http://momentjs.com/](http://momentjs.com/)
