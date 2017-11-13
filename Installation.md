@@ -6,7 +6,7 @@ Make sure you have installed time zone support for mysql or mariadb as explained
 
 ## It is recommended that you install this software with Docker.
 
-Dockerfile may be found at [https://github.com/fspc/ybdb](https://github.com/fspc/ybdb), or you may pull the repository (updated infrequently).
+The Dockerfile may be found at [https://github.com/fspc/ybdb](https://github.com/fspc/ybdb), or you may pull the repository (updated infrequently).
 
 ```
 docker pull bikebike/ybdb
