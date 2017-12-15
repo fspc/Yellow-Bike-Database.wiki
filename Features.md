@@ -8,6 +8,6 @@ Light Bulb ideas to discuss features:
 * POS / Bookkeeping - exporting GnuCash
 * CRM
 * Email List Connector - Mailman example
-* Intuitive record keeping vs shopping cart
+* Intuitive transaction record keeping vs shopping cart
 * Multiple Locations
 * Runs equally well on old and new computer systems: IBM PC 300P Desktop (1gb sdram); Dell Inspiron 8600 Laptop (2gb DDR 333 Memory)
