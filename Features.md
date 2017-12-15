@@ -9,5 +9,6 @@ Light Bulb ideas to discuss features:
 * CRM
 * Email List Connector - Mailman example
 * Intuitive transactional record keeping vs shopping cart
+* Reports
 * Multiple Locations
 * Runs equally well on old and new computer systems: IBM PC 300P Desktop (1gb sdram); Dell Inspiron 8600 Laptop (2gb DDR 333 Memory)
