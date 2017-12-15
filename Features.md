@@ -7,4 +7,6 @@ Light Bulb ideas to discuss features:
 * Etherpad (global and individual)
 * POS / Bookkeeping - exporting GnuCash
 * CRM
+* Email List Connector - Mailman example
 * Multiple Locations
+* Runs equally well on old and new computer systems: IBM PC 300P Desktop (1gb sdram); Dell Inspiron 8600 Laptop (2gb DDR 333 Memory)
