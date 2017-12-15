@@ -5,6 +5,6 @@ Light Bulb ideas to discuss features:
 * Sign-in / Sign-out; hour tracking 
 * Volunteer and Membership benefits
 * Etherpad (global and individual)
-* POS / Bookkeeping
+* POS / Bookkeeping - exporting GnuCash
 * CRM
 * Multiple Locations
