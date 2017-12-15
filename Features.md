@@ -7,3 +7,4 @@ Light Bulb ideas to discuss features:
 * Etherpad (global and individual)
 * POS / Bookkeeping
 * CRM
+* Multiple Locations
