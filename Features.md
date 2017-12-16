@@ -6,7 +6,7 @@ Easy to setup and use with many really, really, useful features for almost every
 * Reports
 * Etherpad (global and individual)
 * POS / Bookkeeping - exporting GnuCash
-* CRM
+* CRM - Constituent Relationship Management
 * Email List Connector - e.g. Mailman
 * Intuitive transactional record keeping vs shopping cart
 * Multiple Locations
