@@ -12,4 +12,4 @@ Light Bulb ideas to discuss features (Put photos of features and/or link to a vi
 * Multiple Locations
 * Runs equally well on old and new computer systems: IBM PC 300P Desktop (1gb sdram); Dell Inspiron 8600 Laptop (2gb DDR 333 Memory)
 * Easy to use interface for volunteers to use and understand.
-* Real software for real Community Bike Shops. Tried and tested!
+* Real software for real Community Bike Shops. Tried, tested and trued!
