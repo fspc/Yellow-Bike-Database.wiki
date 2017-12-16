@@ -6,7 +6,7 @@ Light Bulb ideas to discuss features (Put photos of features and/or link to a vi
 * Etherpad (global and individual)
 * POS / Bookkeeping - exporting GnuCash
 * CRM
-* Email List Connector - Mailman example
+* Email List Connector - e.g. Mailman
 * Intuitive transactional record keeping vs shopping cart
 * Reports
 * Multiple Locations
