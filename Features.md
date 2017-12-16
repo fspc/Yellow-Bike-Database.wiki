@@ -3,6 +3,7 @@ Easy to setup and use, and there are many really, really, useful features for al
 * Customizable and built-in transaction types, e.g. storage transaction with EAB capability
 * Sign-in / Sign-out; hour tracking 
 * Volunteer and Membership benefits
+* Reports
 * Etherpad (global and individual)
 * POS / Bookkeeping - exporting GnuCash
 * CRM
