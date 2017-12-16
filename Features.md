@@ -1,5 +1,6 @@
 Easy to setup and use with many really, really, useful features for almost any bike project in existence:  
 
+* Highly configurable
 * Customizable and built-in transaction types, e.g. storage transaction with EAB capability
 * Sign-in / Sign-out; hour tracking 
 * Volunteer and Membership benefits
