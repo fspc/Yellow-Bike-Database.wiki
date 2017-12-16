@@ -11,5 +11,5 @@ Easy to setup and use with many really, really, useful features for almost every
 * Intuitive transactional record keeping vs shopping cart
 * Multiple Locations
 * Runs equally well on old and new computer systems: IBM PC 300P Desktop (1gb sdram); Dell Inspiron 8600 Laptop (2gb DDR 333 Memory)
-* Easy to use interface for volunteers to use and understand.
+* Easy to use interface for volunteers with an easy learning curve.
 * Real software for real Community Bike Shops. Tried, tested and trued!
