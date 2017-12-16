@@ -1,5 +1,5 @@
-TODO (There are many really, really, useful features for almost every bike project in existence.)  
-Light Bulb ideas to discuss features (Put photos of features and/or link to a video):
+Easy to setup and use, and there are many really, really, useful features for almost every bike project in existence:  
+
 * Customizable and built-in transaction types, e.g. storage transaction with EAB capability
 * Sign-in / Sign-out; hour tracking 
 * Volunteer and Membership benefits
