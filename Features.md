@@ -1,3 +1,8 @@
+<p align="center">
+<b>Real software for real Community Bike Shops</b><br/>  
+<b>Tried, tested and trued!</b>
+</p>
+
 Easy to setup and use with many really, really, useful features for almost any bike project in existence:  
 
 * Highly configurable
